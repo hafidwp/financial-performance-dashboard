@@ -8,7 +8,7 @@ Dengan visualisasi yang interaktif, stakeholders dapat dengan cepat mengambil ke
 ---
 
 ## 📊 Dashboard Preview
-![Financial Dashboard](dashboard.png)
+![Financial Dashboard](Dashboard_Financial.png)
 
 ---
 
